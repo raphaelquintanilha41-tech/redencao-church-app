@@ -16,6 +16,7 @@ import { PrecisoDeOracaoScreen } from './screens/PrecisoDeOracaoScreen';
 import { ProximosPassosScreen } from './screens/ProximosPassosScreen';
 import { DiscipuladoScreen } from './screens/DiscipuladoScreen';
 import { CelulasScreen } from './screens/CelulasScreen';
+import { ProfissionaisScreen } from './screens/ProfissionaisScreen';
 import { PlanosScreen } from './screens/PlanosScreen';
 import { PlanoLeituraScreen } from './screens/PlanoLeituraScreen';
 import { QueroServirScreen } from './screens/QueroServirScreen';
@@ -227,6 +228,16 @@ export default function App() {
               <ProtectedRoute>
                 <AppShell>
                   <DiscipuladoScreen />
+                </AppShell>
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/profissionais"
+            element={
+              <ProtectedRoute>
+                <AppShell>
+                  <ProfissionaisScreen />
                 </AppShell>
               </ProtectedRoute>
             }
