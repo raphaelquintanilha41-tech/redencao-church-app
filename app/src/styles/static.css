@@ -253,3 +253,56 @@
 .campanha-practices-list strong { display: block; }
 .campanha-practices-list small { display: block; color: var(--color-muted); font-size: 15px; line-height: 1.4; }
 .campanha-phase-plan { font-weight: 600; }
+
+/* Profissionais da igreja */
+.prof-title-row { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); }
+.prof-intro { margin: var(--space-1) 0 0; color: var(--color-muted); }
+.prof-icon-btn {
+  flex: none; width: 44px; height: 44px; border-radius: 50%; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--color-accent-soft); color: var(--color-accent); border: 1px solid var(--color-line);
+}
+.prof-chips { display: flex; gap: var(--space-2); overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.prof-chips::-webkit-scrollbar { display: none; }
+.prof-chip {
+  flex: none; padding: 8px 14px; border-radius: var(--radius-pill); cursor: pointer; white-space: nowrap;
+  font-family: var(--font-body); font-size: 15px; font-weight: 600;
+  background: var(--color-surface); color: var(--color-text); border: 1px solid var(--color-line);
+}
+.prof-chip.is-active { background: var(--color-accent); color: #0A1120; border-color: var(--color-accent); }
+.prof-add { align-self: flex-start; padding: 10px 18px; font-size: 16px; }
+.prof-group { display: flex; flex-direction: column; gap: var(--space-3); }
+.prof-group-title {
+  margin: var(--space-2) 0 0; font-family: var(--font-body); font-size: 14px; font-weight: 700;
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-accent);
+  display: flex; align-items: center; gap: var(--space-2);
+}
+.prof-group-title span { font-weight: 600; letter-spacing: 0; color: var(--color-muted); }
+.prof-card { padding: var(--space-4); display: flex; flex-direction: column; gap: var(--space-3); }
+.prof-card-head { display: flex; align-items: center; gap: var(--space-3); }
+.prof-avatar {
+  flex: none; width: 46px; height: 46px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--color-navy); color: #D6B473; font-family: var(--font-heading, var(--font-body)); font-size: 20px; font-weight: 700;
+}
+.prof-card-text { flex: 1; min-width: 0; }
+.prof-name { font-size: 18px; font-weight: 700; color: var(--color-text); overflow-wrap: anywhere; }
+.prof-profession { font-size: 16px; font-weight: 600; color: var(--color-accent); overflow-wrap: anywhere; }
+.prof-services { margin: 0; font-size: 16px; line-height: 1.5; color: var(--color-text); white-space: pre-line; overflow-wrap: anywhere; }
+.prof-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.prof-action { flex: 1; min-width: 120px; padding: 10px 16px; font-size: 16px; text-align: center; text-decoration: none; box-sizing: border-box; }
+.prof-modal {
+  position: fixed; inset: 0; z-index: 120; background: rgba(5, 9, 18, 0.7);
+  display: flex; align-items: flex-end; justify-content: center;
+}
+.prof-modal-card {
+  width: 100%; max-width: 560px; max-height: 92dvh; overflow-y: auto; box-sizing: border-box;
+  background: var(--color-bg); border-radius: var(--radius-card) var(--radius-card) 0 0;
+  padding: var(--space-6) var(--space-4) calc(var(--space-6) + env(safe-area-inset-bottom, 0px));
+  display: flex; flex-direction: column; gap: var(--space-3);
+}
+.prof-modal-card textarea.static-input { resize: vertical; font-family: var(--font-body); }
+.prof-delete {
+  align-self: center; background: none; border: none; cursor: pointer; padding: 8px;
+  font-family: var(--font-body); font-size: 15px; font-weight: 700; color: #C0453B;
+}
