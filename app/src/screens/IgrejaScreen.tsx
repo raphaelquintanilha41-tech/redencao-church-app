@@ -22,7 +22,7 @@ const groups: Group[] = [
   },
   {
     title: 'Faça parte',
-    items: ['Células', 'Quero servir', 'Batismo', 'Testemunhos'],
+    items: ['Células', 'Profissionais da igreja', 'Quero servir', 'Batismo', 'Testemunhos'],
   },
   {
     title: 'Redenção Church',
@@ -41,6 +41,7 @@ const ITEM_ROUTES: Record<string, string> = {
   'Próximos passos': '/proximos-passos',
   Discipulado: '/discipulado',
   'Células': '/celulas',
+  'Profissionais da igreja': '/profissionais',
   'Quero servir': '/quero-servir',
   Batismo: '/batismo',
   Testemunhos: '/testemunhos',
